@@ -59,12 +59,20 @@ React Query = Swiss army knife, covers virtually all data fetching scenarios in 
 - Esse client.ts é como um ponto único para consumir APIs → padrão comum em projetos grandes.
 
 ## Context API
+Usado esse conceito no arquivo `src/context/CartContext.tsx`.
 É uma forma nativa de compartilhar estado global entre componentes sem precisar passar via props
 O conceito de Provider não é ser um componente visual, ele é um **componente de contexto**, ou seja, só serve para "guardar estado" e disponibilizar funções/valores para toda a árvore de componentes abaixo dele.
 Resumindo:
 Pensa assim:
 - Componente visual → Navbar, ProductCard, Button, etc.
 - Provider → uma “caixa invisível” que envolve sua UI e injeta dados/funções.
+
+### Itens usados
+`"use client"` → necessário no Next.js para usar hooks (`useState`, `useContext`), pois esse código roda no cliente (navegador).
+`createContext` → cria o “armazém global”.
+`useContext` → serve para consumir esse armazém.
+`ReactNode` → tipo genérico que representa qualquer coisa renderizável no React (componentes, textos, elementos etc).
+`Product` → tipagem dos produtos (nome, id, preço etc).
 
 ## Diferença entre <a> e <Link> do Next.js
 - O <a href="/products"> que você usou faz um reload da página inteira (igual qualquer site tradicional).

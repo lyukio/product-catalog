@@ -17,4 +17,4 @@ bun dev
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 ## Learnings
-All learnings you can find at LEARNING.md
+You can find everything I've learning coding this project at LEARNING.md
